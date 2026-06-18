@@ -6,10 +6,10 @@ authors = [
     {name = "jex jang",email = "jexjang92@gmail.com"}
 ]
 readme = "README.md"
-requires-python = ">=3.12,<4.0"
+requires-python = ">=3.12,<3.15"
 dependencies = [
     "dotenv (>=0.9.9,<0.10.0)",
-    "livekit-agents[cartesia,deepgram,openai,silero,turn-detector] (==1.0.22)",
+    "livekit-agents[cartesia,deepgram,openai,silero,turn-detector] (==1.6.1)",
     "mem0ai (>=0.1.102,<0.2.0)"
 ]
 
